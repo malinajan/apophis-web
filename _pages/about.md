@@ -57,7 +57,7 @@ Jsem nadšený ajťák se zájmem o hardware a automatizaci.
 ## Další
 
  * Pokud mě chcete pustit na svůj server, můžete využit můj [veřejný SSH
-   klíč](assets/id_green-24-1.pub).
+   klíč](assets/id_green-27-1.pub) (aktualizace klíče 13.12.2026).
  * Pokud mi chcete poslat něco extra tajného, můžete využít můj [veřejný PGP
    klíč](assets/mail.pub) s fingerprintem
    `D6B9 9814 4512 70B3 E987 3B43 D5D6 364C 5BC6 F4A8`.
